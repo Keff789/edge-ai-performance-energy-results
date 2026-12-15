@@ -1,0 +1,56 @@
+[17:36:52] 30 recordings to compute, 15 jobs
+[17:47:31] [1/30] gemm_12: completed 638.0394889269955
+[17:47:40] [2/30] gemm_4: completed 647.3691571679665
+[17:47:43] [3/30] gemm_5: completed 650.3171610630234
+[17:47:44] [4/30] gemm_11: completed 651.596651402011
+[17:47:48] [5/30] gemm_2: completed 654.9467920949683
+[17:47:59] [6/30] gemm_13: completed 666.4208363749785
+[17:48:01] [7/30] gemm_3: completed 667.9113951280015
+[17:48:02] [8/30] gemm_8: completed 669.2418235639925
+[17:48:12] [9/30] gemm_10: completed 678.7997578050126
+[17:48:16] [10/30] gemm_14: completed 683.0219467859715
+[17:48:17] [11/30] gemm_9: completed 683.8562186950003
+[17:48:23] [12/30] gemm_6: completed 690.2233439990086
+[17:48:26] [13/30] gemm_7: completed 693.6070805399795
+[17:48:28] [14/30] gemm_0: completed 695.605687704985
+[17:48:31] [15/30] gemm_1: completed 698.2523908269941
+[17:56:45] [16/30] yolo_1: completed 544.1569848939544
+[17:56:45] [17/30] yolo_2: completed 541.8557317070081
+[17:57:05] [18/30] yolo_0: completed 573.8177668550052
+[17:57:17] [19/30] yolo_3: completed 572.7442993029836
+[17:57:36] [20/30] yolo_4: completed 588.4013034529635
+[17:57:37] [21/30] yolo_9: completed 561.2268415070139
+[17:57:40] [22/30] yolo_5: completed 580.7644172
+[17:57:41] [23/30] yolo_12: completed 554.5868553629844
+[17:57:50] [24/30] yolo_8: completed 578.3450774840312
+[17:57:52] [25/30] yolo_6: completed 590.8869161339826
+[17:58:14] [26/30] yolo_7: completed 612.2730243850383
+[17:58:18] [27/30] yolo_14: completed 586.9779963789624
+[17:58:21] [28/30] yolo_10: completed 603.9847423339961
+[17:58:22] [29/30] yolo_13: completed 593.273740767967
+[17:58:39] [30/30] yolo_11: completed 616.1275765880127
+records completed=30 failed=0
+interval integral vs YAML energy: min -0.0000 %, max +0.0000 %
+duration_consistency: ['matches_legacy_N_over_fs']
+
+Envelope at 2 kS/s:
+  T= 0.02 s  4.220 %  (yolo)
+  T= 0.05 s  2.550 %  (yolo)
+  T=  0.1 s  1.864 %  (yolo)
+  T=  0.2 s  1.465 %  (yolo)
+  T=  0.5 s  1.072 %  (yolo)
+  T=  1.0 s  0.882 %  (yolo)
+  T=  2.0 s  0.769 %  (yolo)
+  T=  5.0 s  0.596 %  (yolo)
+  T= 10.0 s  0.312 %  (yolo)
+
+Persistent minima:
+   {'nominal_duration_s': 0.02, 'persistent_1.0pct_sps': 25000, 'persistent_0.5pct_sps': 100000}
+   {'nominal_duration_s': 0.05, 'persistent_1.0pct_sps': 9400, 'persistent_0.5pct_sps': 45000}
+   {'nominal_duration_s': 0.1, 'persistent_1.0pct_sps': 5500, 'persistent_0.5pct_sps': 25000}
+   {'nominal_duration_s': 0.2, 'persistent_1.0pct_sps': 3300, 'persistent_0.5pct_sps': 9400}
+   {'nominal_duration_s': 0.5, 'persistent_1.0pct_sps': 2500, 'persistent_0.5pct_sps': 5500}
+   {'nominal_duration_s': 1.0, 'persistent_1.0pct_sps': 2000, 'persistent_0.5pct_sps': 2500}
+   {'nominal_duration_s': 2.0, 'persistent_1.0pct_sps': 2000, 'persistent_0.5pct_sps': 2500}
+   {'nominal_duration_s': 5.0, 'persistent_1.0pct_sps': 2000, 'persistent_0.5pct_sps': 2500}
+   {'nominal_duration_s': 10.0, 'persistent_1.0pct_sps': 1200, 'persistent_0.5pct_sps': 2000}
