@@ -18,7 +18,7 @@ Aperture means are exact integrals of the native piecewise-linear interpolant (f
 
 ## Caveats
 
-- Support convention: an aperture reaching beyond the measured trace is clipped to the trace (no extrapolation). For windows touching the start or end of a trace this makes the boundary term of `full` exact. The single 10-s window spans the full trace, so `full` at 10 s is ≈ 0 by construction and must not be read as a sensor result. For shorter durations 2 of 16 windows are affected.
+- Support convention: an aperture reaching beyond the measured trace is clipped to the trace (no extrapolation). For windows touching the start or end of a trace this makes the boundary term of `full` exact. The single 10-s window spans the full trace, so `full` at 10 s is ≈ 0 by construction and must not be read as a sensor result. For shorter durations 2 of 16 windows are affected. [`interior_windows/`](interior_windows/) repeats the aggregation without these cases: at 2 kS/s the envelope changes by at most 0.08 pp (up to 2.2 pp at ≤ 400 S/s, where errors exceed 15 %), and 10 s drops out.
 - 20 ms at 150 S/s: only offsets whose grid hits both window edges have 4 samples (same eligibility as point sampling); `full` is then exact (0 %). The stable minimum rate criterion is unaffected.
 
 ## Files
