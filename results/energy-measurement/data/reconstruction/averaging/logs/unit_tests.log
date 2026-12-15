@@ -1,0 +1,9 @@
+PASS test_constant_signal_exact_all_models
+PASS test_cumulative_integral_matches_linear_window_integral
+real-data bound check: 384 cases, max error/bound = 0.022, violations = 0
+PASS test_full_aperture_bound_real_windows
+PASS test_full_aperture_bound_synthetic
+PASS test_full_aperture_equals_telescoped_form
+PASS test_ineligible_same_as_point
+PASS test_partial_falls_back_to_full_when_tau_not_below_period
+PASS test_partial_small_tau_converges_to_point
